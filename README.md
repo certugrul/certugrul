@@ -41,8 +41,7 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
-**AI & Tools:**  
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+**Tools:**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat)
@@ -63,12 +62,11 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 ## 💻 Featured Projects
 
-### 🍽️ RestoSync - Multi-Channel Restaurant Menu & AI Manager
+### 🍽️ RestoSync - Multi-Channel Restaurant Menu Manager
 
-> A full-stack web application for managing multi-channel restaurant menus (Trendyol Yemek & Yemeksepeti) with Google Gemini AI optimization and a safe simulation engine.
+> A full-stack web application for managing multi-channel restaurant menus (Trendyol Yemek & Yemeksepeti) with a safe simulation engine.
 
 - Built with **Python (FastAPI)**, **React**, **Tailwind CSS**, **Vite**, and **SQLite**
-- **Google Gemini AI** integration for SEO-friendly titles, menu descriptions, and commission-aware smart pricing
 - Safe `SIMULATION` mode, audit logging, and one-click multi-platform stock synchronization
 
 ---
