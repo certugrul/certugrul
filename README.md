@@ -12,6 +12,7 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![HLSL / ShaderLab](https://img.shields.io/badge/ShaderLab%20%2F%20HLSL-222222?style=flat&logo=unity&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 
@@ -25,7 +26,9 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 **Game, 3D & Mobile:**  
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 ![Phaser 4](https://img.shields.io/badge/Phaser_4-4B2E83?style=flat)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 
 **Desktop & Backend:**  
@@ -34,6 +37,8 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 ![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D4?style=flat&logo=dotnet&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
 
 **Databases:**  
@@ -61,7 +66,7 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 [![Lost Temple — Stormy Night Lantern Gameplay](https://raw.githubusercontent.com/certugrul/ThirdPersonRealisticGameUnity/main/docs/media/hero_storm_lantern.jpg)](https://github.com/certugrul/ThirdPersonRealisticGameUnity)
 
-> An atmospheric, photorealistic third-person survival & exploration vertical slice built in **Unity 6.4 HDRP** and engineered for stable **1080p 60 FPS**.
+> An atmospheric, photorealistic third-person survival & exploration vertical slice built in **Unity 6.4 HDRP**, inspired by *The Last of Us Part II* and engineered for stable **1080p 60 FPS**.
 
 | Storm Road & Puddle Reflections | Golden Hour PBR Showcase |
 | :---: | :---: |
@@ -79,14 +84,23 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 ### 💣 [PROTOCOOL ZERO](https://play.google.com/store/apps/details?id=com.protocolzeroo.game)
 
+![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor_7-119EFF?style=flat&logo=capacitor&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+
 > Blind, Deaf, and Mute: A 3-player voice-enabled co-op bomb defusal puzzle game!
 
 | Team & Roles | Deaf (Observer) | Blind (Defuser) | Mute (Analyst) |
 | :---: | :---: | :---: | :---: |
 | ![Team & Roles](assets/protocool-zero/roles.jpg) | ![Deaf Role — Wire Cutting](assets/protocool-zero/deaf-view.jpg) | ![Blind Role — Braille Tactile UI](assets/protocool-zero/blind-view.jpg) | ![Mute Role — Bomb Manual](assets/protocool-zero/mute-view.jpg) |
 
-- Published on **Google Play**
-- Real-time asymmetrical 3-player co-op gameplay with voice communication
+- **Published on Google Play** (`com.protocolzeroo.game`) — packaged for Android via **Capacitor 7**
+- **Asymmetrical 3-Player Co-op:** **Blind (Defuser)** operates a Braille tactile bomb interface, **Deaf (Observer)** reads live bomb modules (wire cutting, dials, symbols, numeric keypad), and **Mute (Analyst)** navigates the bomb manual catalog and sends icon signals
+- **Real-Time Multiplayer & Voice:** Low-latency room & state synchronization built with **Node.js**, **Express**, and **Socket.IO**, paired with live in-game voice communication
+- **Frontend & Rendering:** Built with **React 19**, **TypeScript**, **Vite**, and **Three.js**
 
 ---
 
