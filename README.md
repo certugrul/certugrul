@@ -11,14 +11,19 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 **Languages:**  
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=dotnet&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
 ![HLSL / ShaderLab](https://img.shields.io/badge/ShaderLab%20%2F%20HLSL-222222?style=flat&logo=unity&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 
-**Game Development:**  
+**Frontend:**  
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+
+**Game & Mobile Development:**  
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 ![Phaser 4](https://img.shields.io/badge/Phaser_4-4B2E83?style=flat)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 
 **Desktop & Backend:**  
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
@@ -33,10 +38,20 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 **Tools:**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat)
 ![Inno Setup](https://img.shields.io/badge/Inno_Setup-2B579A?style=flat)
+
+---
+
+## 📱 Published Mobile Games
+
+### 💣 [PROTOCOOL ZERO](https://play.google.com/store/apps/details?id=com.protocolzeroo.game)
+
+> Blind, Deaf, and Mute: A 3-player voice-enabled co-op bomb defusal puzzle game!
+
+- Published on **Google Play**
+- Real-time asymmetrical 3-player co-op gameplay with voice communication
 
 ---
 
