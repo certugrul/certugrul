@@ -42,16 +42,6 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 ## 💻 Featured Projects
 
-### 💼 [PureAccessory - Sales & Finance ERP](https://github.com/certugrul/PureAccessory)
-
-> A desktop Sales & Finance Management (ERP) application designed for retail, inventory, and financial operations.
-
-- Built using **C#**, **.NET 9**, and **WPF**
-- **PostgreSQL** (`Npgsql`) database integration for sales, stock, warehouse, bank, cash, and invoice management
-- PDF reporting (**QuestPDF**), barcode/QR generation (**QRCoder**), auto-updater, and **Inno Setup** packaging
-
----
-
 ### 🎮 [Word Quest - Learn English Vocabulary](https://github.com/certugrul/Word-Quest)
 
 > An interactive browser-based English vocabulary quiz game with audio pronunciation and image-based questions.
