@@ -81,6 +81,10 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 > Blind, Deaf, and Mute: A 3-player voice-enabled co-op bomb defusal puzzle game!
 
+| Team & Roles | Deaf (Observer) | Blind (Defuser) | Mute (Analyst) |
+| :---: | :---: | :---: | :---: |
+| ![Team & Roles](assets/protocool-zero/roles.jpg) | ![Deaf Role — Wire Cutting](assets/protocool-zero/deaf-view.jpg) | ![Blind Role — Braille Tactile UI](assets/protocool-zero/blind-view.jpg) | ![Mute Role — Bomb Manual](assets/protocool-zero/mute-view.jpg) |
+
 - Published on **Google Play**
 - Real-time asymmetrical 3-player co-op gameplay with voice communication
 
