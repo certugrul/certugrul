@@ -10,33 +10,39 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 **Languages:**  
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![HLSL / ShaderLab](https://img.shields.io/badge/ShaderLab%20%2F%20HLSL-222222?style=flat&logo=unity&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 
 **Frontend:**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 
-**Game & Mobile Development:**  
+**Game, 3D & Mobile:**  
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 ![Phaser 4](https://img.shields.io/badge/Phaser_4-4B2E83?style=flat)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 
 **Desktop & Backend:**  
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D4?style=flat&logo=dotnet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
 
 **Databases:**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
-**Tools:**  
+**AI & Tools:**  
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat)
@@ -56,6 +62,16 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 ---
 
 ## 💻 Featured Projects
+
+### 🍽️ RestoSync - Multi-Channel Restaurant Menu & AI Manager
+
+> A full-stack web application for managing multi-channel restaurant menus (Trendyol Yemek & Yemeksepeti) with Google Gemini AI optimization and a safe simulation engine.
+
+- Built with **Python (FastAPI)**, **React**, **Tailwind CSS**, **Vite**, and **SQLite**
+- **Google Gemini AI** integration for SEO-friendly titles, menu descriptions, and commission-aware smart pricing
+- Safe `SIMULATION` mode, audit logging, and one-click multi-platform stock synchronization
+
+---
 
 ### 🎮 [Word Quest - Learn English Vocabulary](https://github.com/certugrul/Word-Quest)
 
