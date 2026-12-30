@@ -106,6 +106,23 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 ## 💻 Featured Projects
 
+### 💼 Sales & Finance Management System (ERP)
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=dotnet&logoColor=white)
+![.NET 9](https://img.shields.io/badge/.NET_9-512BD4?style=flat&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+> A private desktop Sales & Finance Management (ERP) application engineered for retail, inventory, and financial operations.
+
+![ERP Login Screen](assets/erp/login.png)
+
+- Built with **C#**, **.NET 9**, and **WPF (XAML)**
+- **PostgreSQL** (`Npgsql`) database integration covering sales, stock, warehouse, bank, cash, debt, and invoice workflows
+- Automated PDF reporting (**QuestPDF**), barcode/QR printing (**QRCoder**), built-in auto-updater, and **Inno Setup** installer packaging
+
+---
+
 ### 🍽️ RestoSync - Multi-Channel Restaurant Menu Manager
 
 > A full-stack web application for managing multi-channel restaurant menus (Trendyol Yemek & Yemeksepeti) with a safe simulation engine.
