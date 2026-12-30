@@ -115,7 +115,9 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 > A private desktop Sales & Finance Management (ERP) application engineered for retail, inventory, and financial operations.
 
-![ERP Login Screen](assets/erp/login.png)
+| Login Screen | Main Dashboard |
+| :---: | :---: |
+| ![ERP Login Screen](assets/erp/login.png) | ![ERP Dashboard](assets/erp/dashboard.png) |
 
 - Built with **C#**, **.NET 9**, and **WPF (XAML)**
 - **PostgreSQL** (`Npgsql`) database integration covering sales, stock, warehouse, bank, cash, debt, and invoice workflows
