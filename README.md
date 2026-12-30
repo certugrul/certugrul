@@ -66,7 +66,7 @@ Welcome to my GitHub profile! I'm a **Game & Software Developer** building games
 
 [![Lost Temple — Stormy Night Lantern Gameplay](https://raw.githubusercontent.com/certugrul/ThirdPersonRealisticGameUnity/main/docs/media/hero_storm_lantern.jpg)](https://github.com/certugrul/ThirdPersonRealisticGameUnity)
 
-> An atmospheric, photorealistic third-person survival & exploration vertical slice built in **Unity 6.4 HDRP**, inspired by *The Last of Us Part II* and engineered for stable **1080p 60 FPS**.
+> An atmospheric, photorealistic third-person survival & exploration vertical slice built in **Unity 6.4 HDRP** and engineered for stable **1080p 60 FPS**.
 
 | Storm Road & Puddle Reflections | Golden Hour PBR Showcase |
 | :---: | :---: |
