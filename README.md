@@ -1,0 +1,93 @@
+# Hi, I'm Ertuğrul Çivici 👋
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/certugrul)
+
+Welcome to my GitHub profile! I'm a **Game & Software Developer** building games, desktop software, and web applications.
+
+---
+
+## 🚀 Tech Stack
+
+**Languages:**  
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![HLSL / ShaderLab](https://img.shields.io/badge/ShaderLab%20%2F%20HLSL-222222?style=flat&logo=unity&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+
+**Game Development:**  
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
+![Phaser 4](https://img.shields.io/badge/Phaser_4-4B2E83?style=flat)
+
+**Desktop & Backend:**  
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D4?style=flat&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
+
+**Databases:**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Tools:**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat)
+![Inno Setup](https://img.shields.io/badge/Inno_Setup-2B579A?style=flat)
+
+---
+
+## 💻 Featured Projects
+
+### 💼 [PureAccessory - Sales & Finance ERP](https://github.com/certugrul/PureAccessory)
+
+> A desktop Sales & Finance Management (ERP) application designed for retail, inventory, and financial operations.
+
+- Built using **C#**, **.NET 9**, and **WPF**
+- **PostgreSQL** (`Npgsql`) database integration for sales, stock, warehouse, bank, cash, and invoice management
+- PDF reporting (**QuestPDF**), barcode/QR generation (**QRCoder**), auto-updater, and **Inno Setup** packaging
+
+---
+
+### 🎮 [Word Quest - Learn English Vocabulary](https://github.com/certugrul/Word-Quest)
+
+> An interactive browser-based English vocabulary quiz game with audio pronunciation and image-based questions.
+
+- Built using **Phaser 4**, **JavaScript (ES6)**, **Vite**, **HTML5**, and **CSS3**
+- Modular scene architecture, DOM integration, audio sprites, and **Local Storage** persistence
+
+---
+
+### 🚀 [StarterPackUnity](https://github.com/certugrul/StarterPackUnity)
+
+> A reusable Unity starter template structured for rapid game prototyping and clean project organization.
+
+- Built using **Unity**, **C#**, **ShaderLab**, and **HLSL**
+- Includes pre-configured Input System actions, ScriptableObjects architecture, and TextMesh Pro setup
+
+---
+
+### 🐍 [Snake Game (Windows Forms)](https://github.com/certugrul/CSharp-WindowsFormsApplication-ile-YilanOyunu)
+
+> A classic 2D Snake desktop game built in C#.
+
+- Developed using **C#** and **Windows Forms**
+
+---
+
+## 🎓 Education
+
+**Celal Bayar University**
+
+---
+
+## 🌐 Let's Connect
+
+- 🐙 [github.com/certugrul](https://github.com/certugrul)
+
+---
+
+_Game & Software Developer focused on engaging gameplay, clean architecture, and practical software solutions._
